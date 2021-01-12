@@ -39,19 +39,21 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 ## FINAL FANTASY TACTICS: THE WAR OF THE LIONS
 ### 100% speed in battle ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-
+> [ULES00850_ppsspp.ini](.blob/main/inis/351ELEC/ULES00850_ppsspp.ini)  
 > [Settings](./blob/main/settings/FINAL%20FANTASY%20TACTICS.md)
 
 ## FINAL FANTASY VII - CRISIS CORE
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-[Settings](./blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
+> [ULES01048_ppsspp.ini](.blob/main/inis/351ELEC/ULES01048_ppsspp.ini)  
+> [Settings](./blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
 
 ## GUNPEY
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
 
 ## KINGDOM HEARTS - BIRTH BY SLEEP 
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-[Settings](./blob/main/settings/KINGDOM%20HEARTS%20-%20BIRTH%20BY%20SLEEP.md)
+> [Settings](./blob/main/settings/KINGDOM%20HEARTS%20-%20BIRTH%20BY%20SLEEP.md)
 
 ## LITTLE BIG PLANET
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -68,6 +70,9 @@ Default Settings
 ## PATAPON
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 [Settings](./blob/main/settings/PATAPON.md)
+
+## PERSONA
+
 
 ## PIPE MANIA
 ###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -108,6 +113,9 @@ These are unplayable as of today
 - Burnout Dominator (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Burnout Legends (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
+- GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- GRAND THEFT AUTO: CHINATOWN WARS ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Hammerin' hero (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Killzone (20%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
