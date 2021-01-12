@@ -127,11 +127,11 @@ Welcome to the rg351p-ppsspp-settings wiki!
 > [Settings](../../blob/main/settings/PATAPON.md)
 
 ## PERSONA
-### ?
+### No info
 > [ULUS10432_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10432_ppsspp.ini)  
 
 ## PERSONA 2
-### ?
+### No info
 > [ULES01557_ppsspp.ini](../../blob/main/inis/351ELEC/ULES01557_ppsspp.ini)  
 
 ## PERSONA 3
@@ -188,12 +188,12 @@ Welcome to the rg351p-ppsspp-settings wiki!
 > Default works too
 
 ## HOT SHOTS GOLF / EVERYBODY'S GOLF
-### 29/30 FPS gameplay (*) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 29/30 FPS gameplay (*) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > \* Shotbar working at 60 FPS but getting black screen or flickering if you fix it with auto frameskip on 
 > [Settings](../../blob/main/settings/HOT%20SHOTS%20GOLF.md)
 
 ## VALKYRIA CHRONICLES 2
-### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Use default config
 
 ## VIRTUA TENNIS: WORLD TOUR
@@ -205,15 +205,15 @@ Welcome to the rg351p-ppsspp-settings wiki!
 > No settings yet
 
 ## YS: THE OATH IN FELGHANA
-### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
 ## YS SEVEN
-### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
 ## YS VS. SORA NO KISEI
-### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
 ## Z.H.P. UNLOSING RANGER VS DARKDEATH EVILMAN
