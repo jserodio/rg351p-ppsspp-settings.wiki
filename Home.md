@@ -2,6 +2,14 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 # PSP games that perform well on the RG351 (from A to Z)
 
+## BLAZBLUE CONTINUUM SHIFT
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
+## BRAVE STORY
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## BOMBERMAN 
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10121_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10121_ppsspp.ini)  
@@ -11,6 +19,10 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10277_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10277_ppsspp.ini)  
 > Default works too
+
+## CLADUN
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
 
 ## CRUSH
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -32,23 +44,51 @@ Welcome to the rg351p-ppsspp-settings wiki!
 > [ULUS10461_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10461_ppsspp.ini)  
 > [Settings](../../blob/main/settings/DISGAEA%202.md)
 
+## DISSIDIA - FINAL FANTASY
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Default config
+
 ## DRAGON BALL Z - SHIN BUDOKAI ANOTHER ROAD
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10234_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10234_ppsspp.ini)  
 > [Settings](../../blob/main/settings/DRAGON%20BALL%20Z%20-%20SHIN%20BUDOKAI%20ANOTHER%20ROAD.md)
+
+## DYNASTY WARRIORS: STRIKEFORCE
+### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
 
 ## FINAL FANTASY TACTICS: THE WAR OF THE LIONS
 ### 100% speed in battle ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULES00850_ppsspp.ini](../../blob/main/inis/351ELEC/ULES00850_ppsspp.ini)  
 > [Settings](../../blob/main/settings/FINAL%20FANTASY%20TACTICS.md)
 
+## FINAL FANTASY 3
+### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## FINAL FANTASY VII - CRISIS CORE
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULES01048_ppsspp.ini](../../blob/main/inis/351ELEC/ULES01048_ppsspp.ini)  
 > [Settings](../../blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
 
+## GOD EATER BURST
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
+## GURUMIN
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## GUNPEY
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
+## HALF-MINUTE HERO
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Default config
+
+## HEXZY FORCE
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
 ## KINGDOM HEARTS - BIRTH BY SLEEP 
@@ -66,13 +106,25 @@ Welcome to the rg351p-ppsspp-settings wiki!
 > [Settings](../../blob/main/settings/LOCOROCO.md)
 > Default works too
 
+## LUNAR: SILVER STAR HARMONY
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## MEGAMAN MAVERICK HUNTER X
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-[Settings](../../blob/main/settings/MEGAMAN%20MAVERICK%20HUNTER%20X.md)
+> [Settings](../../blob/main/settings/MEGAMAN%20MAVERICK%20HUNTER%20X.md)
+
+## MONSTER HUNTER FREEDOM UNITE
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10391_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10391_ppsspp.ini)  
+
+## NAYUTA NO KISEI
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
 
 ## PATAPON
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-[Settings](../../blob/main/settings/PATAPON.md)
+> [Settings](../../blob/main/settings/PATAPON.md)
 
 ## PERSONA
 ### ?
@@ -91,23 +143,36 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## PRINNY: CAN I BE THE HERO
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## RIDGE RACER
-### 30/60 FPS (100% speed and smooth in all tracks) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-> [Settings](../../blob/main/settings/RIDGE%20RACER.md) 
+### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [Settings](../../blob/main/settings/RIDGE%20RACER.md)  
 > [UCES00002_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00002_ppsspp.ini)  
 > [ULUS10001_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10001_ppsspp.ini)  
 
 ## RIDGE RACER 2
-### 30/60 FPS (100% speed and smooth in all tracks) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [UCES00422_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00422_ppsspp.ini) 
+
+## STAR OCEAN
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 
 ## STEINSGATE
 ### 30/30 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../../blob/main/settings/STEINSGATE.md)
 
+## TACTICS OGRE: LET US CLING TOGETHER
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## TEKKEN DARK RESURRECTION
 ### 30/60 FPS 100% speed in battle - 60/60 FPS in Menus ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../../blob/main/settings/TEKKEN%20DARK%20RESURRECTION.md)
+> [ULJS00048_ppsspp.ini](../../blob/main/inis/351ELEC/ULJS00048_ppsspp.ini) 
+> [ULUS10139_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10139_ppsspp.ini]) 
 
 ## THE 3RD BIRTHDAY (PARASITE EVE 3)
 ### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -117,13 +182,39 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## ULTIMATE GHOSTS'N GOBLINS
+### 30/30 FPS (100% speed, might lag when catching) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10105_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10105_ppsspp.ini) 
+> Default works too
+
 ## HOT SHOTS GOLF / EVERYBODY'S GOLF
-### 29/30 FPS gameplay (*)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+### 29/30 FPS gameplay (*) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
 > \* Shotbar working at 60 FPS but getting black screen or flickering if you fix it with auto frameskip on 
 > [Settings](../../blob/main/settings/HOT%20SHOTS%20GOLF.md)
 
+## VALKYRIA CHRONICLES 2
+### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+> Use default config
+
 ## VIRTUA TENNIS: WORLD TOUR
-###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
+## WILD ARMS
+### 60/60 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
+## YS: THE OATH IN FELGHANA
+### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+> No settings yet
+
+## YS SEVEN
+### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+> No settings yet
+
+## YS VS. SORA NO KISEI
+### 30/30 FPS (100% smooth gameplay) ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+> No settings yet
 
 ## Z.H.P. UNLOSING RANGER VS DARKDEATH EVILMAN
 ### 60/60 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -144,6 +235,7 @@ These are unplayable as of today
 - Medievil Resurrection (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Metal Gear Solid - Peace Walker (100% speed 20/20fps)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
 - Metal Slug Complete ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
+- Need for Speed Underground Rivals (80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Outrun 2006: Coast 2 Coast (50%-80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Phantasy star portable 2 (60%-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Ratchet and clank (70-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
