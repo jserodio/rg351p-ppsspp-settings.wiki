@@ -112,6 +112,7 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 ## MEGAMAN MAVERICK HUNTER X
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULES00251_ppsspp.ini](../../blob/main/inis/351ELEC/ULES00251_ppsspp.ini)  
 > [Settings](../../blob/main/settings/MEGAMAN%20MAVERICK%20HUNTER%20X.md)
 
 ## MONSTER HUNTER FREEDOM UNITE
