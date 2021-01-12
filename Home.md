@@ -243,4 +243,5 @@ These are unplayable as of today
 - Ratchet and clank (70-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Silent Hill Origins (40%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Socom US NAVY SEALS FireTeam Bravo (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Splinter Cell - Essentials (ends up bugging out PPSSPP) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Tekken 6 (60%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
