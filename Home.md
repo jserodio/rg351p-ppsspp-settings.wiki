@@ -1,0 +1,123 @@
+Welcome to the rg351p-ppsspp-settings wiki!
+
+# PSP games that perform well on the RG351 (from A to Z)
+
+## BOMBERMAN 
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10121_ppsspp.ini](./blob/main/inis/351ELEC/ULUS10121_ppsspp.ini)  
+> [Settings](./blob/main/settings/BOMBERMAN.md)
+
+## CASTLEVANIA THE DRACULA X CHRONICLES
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10277_ppsspp.ini](./blob/main/inis/351ELEC/ULUS10277_ppsspp.ini)  
+> Default Settings also work
+
+## CRUSH
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULES00765_ppsspp.ini](./blob/main/inis/351ELEC/ULES00765_ppsspp.ini)  
+> Default Settings also work
+
+## DAXTER
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [NPEG00025_ppsspp.ini](./blob/main/inis/351ELEC/NPEG00025_ppsspp.ini)  
+> Default Settings also work
+
+## DISGAEA INFINITE
+### 60/60 fps (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10522_ppsspp.ini](.blob/main/inis/351ELEC/ULUS10522_ppsspp.ini)  
+> [Settings](./blob/main/settings/DISGAEA%20INFINITE.md)
+
+## DISGAEA 2 - DARK HERO DAYS
+### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10461_ppsspp.ini](.blob/main/inis/351ELEC/ULUS10461_ppsspp.ini)  
+> [Settings](./blob/main/settings/DISGAEA%202.md)
+
+## DRAGON BALL Z - SHIN BUDOKAI ANOTHER ROAD
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [ULUS10234_ppsspp.ini](.blob/main/inis/351ELEC/ULUS10234_ppsspp.ini)  
+> [Settings](./blob/main/settings/DRAGON%20BALL%20Z%20-%20SHIN%20BUDOKAI%20ANOTHER%20ROAD.md)
+
+## FINAL FANTASY TACTICS: THE WAR OF THE LIONS
+### 100% speed in battle ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+
+> [Settings](./blob/main/settings/FINAL%20FANTASY%20TACTICS.md)
+
+## FINAL FANTASY VII - CRISIS CORE
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
+
+## GUNPEY
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+
+## KINGDOM HEARTS - BIRTH BY SLEEP 
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/KINGDOM%20HEARTS%20-%20BIRTH%20BY%20SLEEP.md)
+
+## LITTLE BIG PLANET
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+Default Settings
+
+## LOCOROCO
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/LOCOROCO.md)
+
+## MEGAMAN MAVERICK HUNTER X
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/MEGAMAN%20MAVERICK%20HUNTER%20X.md)
+
+## PATAPON
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/PATAPON.md)
+
+## PIPE MANIA
+###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+
+## RIDGE RACER
+### 30/60 FPS (100% speed and smooth in all tracks) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/RIDGE%20RACER.md) 
+
+## STEINSGATE
+### 30/30 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/STEINSGATE.md)
+
+## TEKKEN DARK RESURRECTION
+### 30/60 FPS 100% speed in battle - 60/60 FPS in Menus ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/TEKKEN%20DARK%20RESURRECTION.md)
+
+## THE 3RD BIRTHDAY (PARASITE EVE 3)
+### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/THE%203RD%20BIRTHDAY%20(PARASITE%20EVE%203).md)
+
+## THE SIMS 2
+###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+
+## HOT SHOTS GOLF / EVERYBODY'S GOLF
+### 29/30 FPS gameplay (*)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable
+\* Shotbar working at 60 FPS but getting black screen or flickering if you fix it with auto frameskip on 
+[Settings](./blob/main/settings/HOT%20SHOTS%20GOLF.md)
+
+## VIRTUA TENNIS: WORLD TOUR
+###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+
+## Z.H.P. UNLOSING RANGER VS DARKDEATH EVILMAN
+### 60/60 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+[Settings](./blob/main/settings/Z.H.P.%20UNLOSING%20RANGER%20VS%20DARKDEATH%20EVILMAN.md)
+
+## Games we tried and you should avoid (from A to Z)
+These are unplayable as of today
+- Burnout Dominator (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Burnout Legends (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
+- Hammerin' hero (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Killzone (20%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Mana Khemia (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Medievil Resurrection (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Metal Gear Solid - Peace Walker (100% speed 20/20fps)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
+- Metal Slug Complete ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
+- Outrun 2006: Coast 2 Coast (50%-80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Phantasy star portable 2 (60%-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Ratchet and clank (70-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Silent Hill Origins (40%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Socom US NAVY SEALS FireTeam Bravo (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Tekken 6 (60%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
