@@ -124,6 +124,7 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 ## PATAPON
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [UCES00995_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00995_ppsspp.ini)  
 > [Settings](../../blob/main/settings/PATAPON.md)
 
 ## PERSONA
