@@ -10,17 +10,17 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ## CASTLEVANIA THE DRACULA X CHRONICLES
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10277_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10277_ppsspp.ini)  
-> Default Settings also work
+> Default works too
 
 ## CRUSH
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULES00765_ppsspp.ini](../../blob/main/inis/351ELEC/ULES00765_ppsspp.ini)  
-> Default Settings also work
+> Default works too
 
 ## DAXTER
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [NPEG00025_ppsspp.ini](../../blob/main/inis/351ELEC/NPEG00025_ppsspp.ini)  
-> Default Settings also work
+> Default  works too
 
 ## DISGAEA INFINITE
 ### 60/60 fps (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -58,11 +58,13 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 ## LITTLE BIG PLANET
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-Default Settings
+> Default Settings
 
 ## LOCOROCO
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-[Settings](../../blob/main/settings/LOCOROCO.md)
+> [UCES00304_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00304_ppsspp.ini)  
+> [Settings](../../blob/main/settings/LOCOROCO.md)
+> Default works too
 
 ## MEGAMAN MAVERICK HUNTER X
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -92,6 +94,12 @@ Default Settings
 ## RIDGE RACER
 ### 30/60 FPS (100% speed and smooth in all tracks) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../../blob/main/settings/RIDGE%20RACER.md) 
+> [UCES00002_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00002_ppsspp.ini)  
+> [ULUS10001_ppsspp.ini](../../blob/main/inis/351ELEC/ULUS10001_ppsspp.ini)  
+
+## RIDGE RACER 2
+### 30/60 FPS (100% speed and smooth in all tracks) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> [UCES00422_ppsspp.ini](../../blob/main/inis/351ELEC/UCES00422_ppsspp.ini) 
 
 ## STEINSGATE
 ### 30/30 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
