@@ -148,6 +148,10 @@ Drop your **ini** files here for **351ELEC**
 ###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## PRINCE OF PERSIA THE FORGOTTEN SANDS
+### 30/30 FPS (100% SPEED) micro-lag when creating cache, replaying should be very smooth
+> [ULUS10480_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10480_ppsspp.ini)  
+
 ## PRINNY: CAN I BE THE HERO
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
