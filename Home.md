@@ -103,7 +103,7 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ## LOCOROCO
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [UCES00304_ppsspp.ini](../blob/main/inis/351ELEC/UCES00304_ppsspp.ini)  
-> [Settings](../blob/main/settings/LOCOROCO.md)
+> [Settings](../blob/main/settings/LOCOROCO.md)  
 > Default works too
 
 ## LUNAR: SILVER STAR HARMONY
