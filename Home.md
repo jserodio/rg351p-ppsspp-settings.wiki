@@ -172,9 +172,9 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 ## TEKKEN DARK RESURRECTION
 ### 30/60 FPS 100% speed in battle - 60/60 FPS in Menus ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-> [Settings](../blob/main/settings/TEKKEN%20DARK%20RESURRECTION.md)
-> [ULJS00048_ppsspp.ini](../blob/main/inis/351ELEC/ULJS00048_ppsspp.ini) 
-> [ULUS10139_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10139_ppsspp.ini]) 
+> [Settings](../blob/main/settings/TEKKEN%20DARK%20RESURRECTION.md)  
+> [ULJS00048_ppsspp.ini](../blob/main/inis/351ELEC/ULJS00048_ppsspp.ini)  
+> [ULUS10139_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10139_ppsspp.ini)  
 
 ## THE 3RD BIRTHDAY (PARASITE EVE 3)
 ### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
