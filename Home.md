@@ -187,6 +187,7 @@ Welcome to the rg351p-ppsspp-settings wiki!
 ## ULTIMATE GHOSTS'N GOBLINS
 ### 30/30 FPS (100% speed, might lag when catching) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10105_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10105_ppsspp.ini)  
+> [ULES00419_ppsspp.ini](../blob/main/inis/351ELEC/ULES00419_ppsspp.ini)  
 > Default works too
 
 ## HOT SHOTS GOLF / EVERYBODY'S GOLF
