@@ -2,8 +2,8 @@ Welcome to the rg351p-ppsspp-settings wiki!
 
 # PSP games that perform well on the RG351 (from A to Z)
 
-Drop your **ini** files here for **351ELEC**
-`GAMES PARTITION: /gamedata/ppsspp/PSP/SYSTEM`
+Drop your **ini** files here for **351ELEC**  
+`GAMES PARTITION:/gamedata/ppsspp/PSP/SYSTEM`
 
 ## BLAZBLUE CONTINUUM SHIFT
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
