@@ -25,7 +25,11 @@ Drop your **ini** files here for **351ELEC**
 
 ## CLADUN
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-> No settings yet
+> Plays on defaults
+
+## CLADUN X2
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
 
 ## CRUSH
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -55,6 +59,14 @@ Drop your **ini** files here for **351ELEC**
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10234_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10234_ppsspp.ini)  
 > [Settings](../blob/main/settings/DRAGON%20BALL%20Z%20-%20SHIN%20BUDOKAI%20ANOTHER%20ROAD.md)
+
+## EXIT
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
+
+## EXIT 2
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
 
 ## DYNASTY WARRIORS: STRIKEFORCE
 ### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -93,6 +105,10 @@ Drop your **ini** files here for **351ELEC**
 ## HEXZY FORCE
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
+
+## HOLY INVASION OF PRIVACY, BADMAN, WHAT DID I DO TO DESERVE THIS?
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
 
 ## KINGDOM HEARTS - BIRTH BY SLEEP 
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -245,11 +261,15 @@ These are unplayable as of today
 - Medievil Resurrection (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Metal Gear Solid - Peace Walker (100% speed 20/20fps)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
 - Metal Slug Complete ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
+- NBA Street Showdown ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
 - Need for Speed Underground Rivals (80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Outrun 2006: Coast 2 Coast (50%-80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Phantasy star portable 2 (60%-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Rainbow Six Vegas ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
 - Ratchet and clank (70-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Silent Hill Origins (40%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Socom US NAVY SEALS FireTeam Bravo (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Splinter Cell - Essentials (ends up bugging out PPSSPP) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Tekken 6 (60%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Tony Hawk's Project 8 ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
+- Tony Hawk's Underground 2 Remix ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
