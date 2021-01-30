@@ -74,9 +74,9 @@ Drop your **ini** files here for **351ELEC**
 > [ULES01048_ppsspp.ini](../blob/main/inis/351ELEC/ULES01048_ppsspp.ini)  
 > [Settings](../blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
 
-## GOD EATER BURST
+## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-> No settings yet
+> Works on defaults, make sure **I/O Timing Method** is set **Simulate UMD Delays**
 
 ## GURUMIN
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
