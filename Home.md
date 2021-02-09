@@ -5,6 +5,10 @@ Welcome to the rg351p-ppsspp-settings wiki!
 Drop your **ini** files here for **351ELEC**  
 `GAMES PARTITION:/gamedata/ppsspp/PSP/SYSTEM`
 
+## Ape Escape: On the Loose
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> No settings yet
+
 ## BLAZBLUE CONTINUUM SHIFT
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
