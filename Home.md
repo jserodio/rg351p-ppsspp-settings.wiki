@@ -277,3 +277,4 @@ These are unplayable as of today
 - Tekken 6 (60%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
 - Tony Hawk's Project 8 ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
 - Tony Hawk's Underground 2 Remix ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
+- UNO (minis) Doesn't draw any cards to start playing ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
