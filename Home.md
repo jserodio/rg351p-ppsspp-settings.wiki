@@ -9,6 +9,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## BEJEWELED
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
+
 ## BLAZBLUE CONTINUUM SHIFT
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
@@ -168,6 +172,10 @@ Drop your **ini** files here for **351ELEC**
 ###  ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## PIXEL RUSH
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
+
 ## PRINCE OF PERSIA THE FORGOTTEN SANDS
 ### 30/30 FPS (100% SPEED) micro-lag when creating cache, replaying should be very smooth
 > [ULUS10480_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10480_ppsspp.ini)  
@@ -193,6 +201,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../blob/main/settings/STEINSGATE.md)
 
+## SKY FORCE
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
+
 ## TACTICS OGRE: LET US CLING TOGETHER
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
@@ -202,6 +214,10 @@ Drop your **ini** files here for **351ELEC**
 > [Settings](../blob/main/settings/TEKKEN%20DARK%20RESURRECTION.md)  
 > [ULJS00048_ppsspp.ini](../blob/main/inis/351ELEC/ULJS00048_ppsspp.ini)  
 > [ULUS10139_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10139_ppsspp.ini)  
+
+## TETRIS
+### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Plays on defaults
 
 ## THE 3RD BIRTHDAY (PARASITE EVE 3)
 ### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
