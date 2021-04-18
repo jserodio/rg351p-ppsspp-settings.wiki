@@ -30,6 +30,7 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10277_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10277_ppsspp.ini)  
 > Default works too
+> Broken on PPSSPP v1.11 🤬 (black screen after konami splash)
 
 ## CLADUN
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -87,7 +88,8 @@ Drop your **ini** files here for **351ELEC**
 
 ## FINAL FANTASY 3
 ### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
-> No settings yet
+> For no stuttering intro (skip buffer effects, force max fps 30, frameskip off, no buffer and cpu clock to 333, save and restart)
+> No ini yet sorry
 
 ## FINAL FANTASY VII - CRISIS CORE
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
