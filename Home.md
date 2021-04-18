@@ -89,6 +89,7 @@ Drop your **ini** files here for **351ELEC**
 ## FINAL FANTASY 3
 ### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > For no stuttering intro (skip buffer effects, force max fps 30, frameskip off, no buffer and cpu clock to 333, save and restart)
+> USA version has much less input lag than european version (not sure why!)
 > No ini yet sorry
 
 ## FINAL FANTASY VII - CRISIS CORE
