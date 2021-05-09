@@ -64,6 +64,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Default config
 
+## Dissidia - Final Fantasy
+### 30/30 FPS (100% smooth gameplay)
+> Default config
+
 ## DRAGON BALL Z - SHIN BUDOKAI ANOTHER ROAD
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10234_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10234_ppsspp.ini)  
