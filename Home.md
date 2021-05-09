@@ -64,7 +64,7 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Default config
 
-## Dissidia - Final Fantasy
+## Dissidia 012 - Doidecim Final Fantasy
 ### 30/30 FPS (100% smooth gameplay)
 > Default config
 
