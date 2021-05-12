@@ -197,6 +197,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## Need for Speed: Underground Rivals
+### 30/30 FPS (Almost 100% smooth gameplay, occasional hiccup) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## Need for Speed: Most Wanted 5-1-0
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
