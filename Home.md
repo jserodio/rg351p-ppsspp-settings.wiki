@@ -133,6 +133,10 @@ Drop your **ini** files here for **351ELEC**
 > [ULES01048_ppsspp.ini](../blob/main/inis/351ELEC/ULES01048_ppsspp.ini)  
 > [Settings](../blob/main/settings/FINAL%20FANTASY%20VII%20-%20CRISIS%20CORE.md)
 
+## Full Auto 2: Battlelines
+### 20/20 FPS (100% smooth gameplay(?), the 20fps cap seems to be like this for the game) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Works on defaults, make sure **I/O Timing Method** is set **Simulate UMD Delays**
@@ -247,6 +251,10 @@ Drop your **ini** files here for **351ELEC**
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## Pro Bull Riders: Out of the Chute
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## RIDGE RACER
 ### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../blob/main/settings/RIDGE%20RACER.md)  
@@ -320,6 +328,10 @@ Drop your **ini** files here for **351ELEC**
 ## VIRTUA TENNIS: WORLD TOUR
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
+
+## Wangan Midnight Portable
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## WILD ARMS
 ### 60/60 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
