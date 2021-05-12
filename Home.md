@@ -30,6 +30,14 @@ Drop your **ini** files here for **351ELEC**
 > [ULUS10121_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10121_ppsspp.ini)  
 > [Settings](../blob/main/settings/BOMBERMAN.md)
 
+## Cars
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## Cars 2
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## CASTLEVANIA THE DRACULA X CHRONICLES
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10277_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10277_ppsspp.ini)  
