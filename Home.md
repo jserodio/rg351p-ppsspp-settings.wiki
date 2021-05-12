@@ -54,6 +54,14 @@ Drop your **ini** files here for **351ELEC**
 > [NPEG00025_ppsspp.ini](../blob/main/inis/351ELEC/NPEG00025_ppsspp.ini)  
 > Default  works too
 
+## DAVE MIRRA BMX CHALLENGE
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## DEAD TO RIGHTS: RECKONING
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## DISGAEA INFINITE
 ### 60/60 fps (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10522_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10522_ppsspp.ini)  
@@ -88,6 +96,14 @@ Drop your **ini** files here for **351ELEC**
 ## DYNASTY WARRIORS: STRIKEFORCE
 ### 30/30 (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
+
+## FAMILY GUY: THE GAME
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## FATE-TIGER: COLOSSEUM
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## FINAL FANTASY TACTICS: THE WAR OF THE LIONS
 ### 100% speed in battle ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -129,6 +145,14 @@ Drop your **ini** files here for **351ELEC**
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Plays on defaults
 
+## Initial D: Street Stage
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## Kamen no Maid Guy: Boyoyon Battle Royale
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## KINGDOM HEARTS - BIRTH BY SLEEP 
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULES01441_ppsspp.ini](../blob/main/inis/351ELEC/ULES01441_ppsspp.ini)  
@@ -157,9 +181,21 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10391_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10391_ppsspp.ini)  
 
+## Mortal Kombat: Unchained
+### 50/60 FPS (Seems to play perfectly smooth) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## NAYUTA NO KISEI
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
+
+## Need for Speed: Most Wanted 5-1-0
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## Obscure: The Aftermath
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## PATAPON
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
@@ -205,6 +241,14 @@ Drop your **ini** files here for **351ELEC**
 ### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [UCES00422_ppsspp.ini](../blob/main/inis/351ELEC/UCES00422_ppsspp.ini) 
 
+## SBK Superbike World Championship
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
+## Shinobido: Tales of the Ninja
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## STAR OCEAN
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 
@@ -215,6 +259,10 @@ Drop your **ini** files here for **351ELEC**
 ## SKY FORCE
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Plays on defaults
+
+## Soul Calibur: Broken Destiny
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## TACTICS OGRE: LET US CLING TOGETHER
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
