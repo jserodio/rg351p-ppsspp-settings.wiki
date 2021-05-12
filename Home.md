@@ -57,6 +57,10 @@ Drop your **ini** files here for **351ELEC**
 > [ULES00765_ppsspp.ini](../blob/main/inis/351ELEC/ULES00765_ppsspp.ini)  
 > Default works too
 
+## Days of Thunder (PSP Minis)
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## DAXTER
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [NPEG00025_ppsspp.ini](../blob/main/inis/351ELEC/NPEG00025_ppsspp.ini)  
@@ -332,6 +336,10 @@ Drop your **ini** files here for **351ELEC**
 ## YS VS. SORA NO KISEI
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
+
+## Zombie Tycoon (PSP Minis)
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## Z.H.P. UNLOSING RANGER VS DARKDEATH EVILMAN
 ### 60/60 FPS gameplay (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
