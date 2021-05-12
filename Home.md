@@ -161,6 +161,10 @@ Drop your **ini** files here for **351ELEC**
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Plays on defaults
 
+## Hot Shots Tennis: Get A Grip
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## Initial D: Street Stage
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
@@ -264,6 +268,10 @@ Drop your **ini** files here for **351ELEC**
 ## RIDGE RACER 2
 ### 30/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [UCES00422_ppsspp.ini](../blob/main/inis/351ELEC/UCES00422_ppsspp.ini) 
+
+## Rocky Balboa
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## SBK Superbike World Championship
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
