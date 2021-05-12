@@ -330,7 +330,7 @@ Drop your **ini** files here for **351ELEC**
 > No settings yet
 
 ## Wangan Midnight Portable
-### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## WILD ARMS
