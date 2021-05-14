@@ -74,6 +74,10 @@ Drop your **ini** files here for **351ELEC**
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
+## Def Jam Fight for NY: The Takeover
+### 60/60 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## DISGAEA INFINITE
 ### 60/60 fps (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [ULUS10522_ppsspp.ini](../blob/main/inis/351ELEC/ULUS10522_ppsspp.ini)  
