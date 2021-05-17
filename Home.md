@@ -322,6 +322,10 @@ Drop your **ini** files here for **351ELEC**
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Plays on defaults
 
+## The Con
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
+
 ## THE 3RD BIRTHDAY (PARASITE EVE 3)
 ### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > [Settings](../blob/main/settings/THE%203RD%20BIRTHDAY%20(PARASITE%20EVE%203).md)
