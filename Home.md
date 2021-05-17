@@ -9,6 +9,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > No settings yet
 
+## Assassin's Creed: Bloodlines 
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects NOT CHECKED + No frameskipping
+
 ## BEJEWELED
 ### ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Plays on defaults
@@ -144,6 +148,10 @@ Drop your **ini** files here for **351ELEC**
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
 > Works on defaults, make sure **I/O Timing Method** is set **Simulate UMD Delays**
+
+## Grand Theft Auto: Chinatown Wars
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects NOT CHECKED + No frameskipping
 
 ## GURUMIN
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
