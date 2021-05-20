@@ -6,7 +6,7 @@ Drop your **ini** files here for **351ELEC**
 `GAMES PARTITION:/gamedata/ppsspp/PSP/SYSTEM`
 
 ## Ape Escape: On the Loose
-### 30/30 FPS (100% smooth gameplay) ![#008000](https://placehold.it/15/008000/000000?text=+) Good
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > No settings yet
 
 ## Assassin's Creed: Bloodlines 
