@@ -385,7 +385,7 @@ Drop your **ini** files here for **351ELEC**
 These are unplayable as of today
 - Burnout Dominator (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Burnout Legends (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
--Digimon Adventure 8-11/30 fps Unplayable
+- Digimon Adventure 8-11/30 fps ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
 - GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
