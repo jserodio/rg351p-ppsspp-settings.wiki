@@ -383,31 +383,31 @@ Drop your **ini** files here for **351ELEC**
 
 ## Games we tried and you should avoid (from A to Z)
 These are unplayable as of today
-- Burnout Dominator (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Burnout Legends (50%-70%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
+- Burnout Dominator (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Burnout Legends (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 -Digimon Adventure 8-11/30 fps Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
-- GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- GRAND THEFT AUTO: CHINATOWN WARS ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Hammerin' hero (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Killzone (20%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Mana Khemia (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Medievil Resurrection (50%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Metal Gear Solid - Peace Walker (100% speed 20/20fps)  ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
-- Metal Slug Complete ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable with huge input lag
-- NBA Street Showdown ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
-- Need for Speed Underground Rivals (80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Outrun 2006: Coast 2 Coast (50%-80%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Phantasy star portable 2 (60%-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Rainbow Six Vegas ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
-- Ratchet and clank (70-99%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Silent Hill Origins (40%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Socom US NAVY SEALS FireTeam Bravo (slow) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Splinter Cell - Essentials (ends up bugging out PPSSPP) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Tekken 6 (60%) ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable
-- Tony Hawk's Project 8 ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
-- Tony Hawk's Underground 2 Remix ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) Playable Default Settings
-- UNO (minis) Doesn't draw any cards to start playing ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable  
-- Zenonia ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) Unplayable. Input lags, the text and animation runs really choppy.
+- GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- GRAND THEFT AUTO: CHINATOWN WARS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Hammerin' hero (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Killzone (20%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Mana Khemia (slow) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Medievil Resurrection (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Metal Gear Solid - Peace Walker (100% speed 20/20fps)  ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable with huge input lag
+- Metal Slug Complete ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable with huge input lag
+- NBA Street Showdown ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable Default Settings
+- Need for Speed Underground Rivals (80%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Outrun 2006: Coast 2 Coast (50%-80%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Phantasy star portable 2 (60%-99%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Rainbow Six Vegas ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable Default Settings
+- Ratchet and clank (70-99%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Silent Hill Origins (40%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Socom US NAVY SEALS FireTeam Bravo (slow) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Splinter Cell - Essentials (ends up bugging out PPSSPP) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Tekken 6 (60%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Tony Hawk's Project 8 ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable Default Settings
+- Tony Hawk's Underground 2 Remix ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable Default Settings
+- UNO (minis) Doesn't draw any cards to start playing ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable  
+- Zenonia ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable. Input lags, the text and animation runs really choppy.
