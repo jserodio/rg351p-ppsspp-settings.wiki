@@ -271,6 +271,13 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
+## Rengoku II: Stairway to H E A V E N
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
+> Had a save file in front of the first two bosses and there was a visible stutter as well as  
+> input lag due to buffer frame set to 2  
+> use frame skip for the stutter and no-buffer frames for better input and just in case  
+> you face stutter set buffer frame to 1 but remember there will be lag input  
+
 ## RIDGE RACER
 ### 30/60 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > [Settings](../blob/main/settings/RIDGE%20RACER.md)  
