@@ -337,6 +337,10 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (99% smooth gameplay, minor fps drops in some gunfights) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > [Settings](../blob/main/settings/THE%203RD%20BIRTHDAY%20(PARASITE%20EVE%203).md)
 
+## THE LEGEND OF HEROES TRAILS IN THE SKY
+### 100% SPEED
+> No settings needed (works as default)
+
 ## THE SIMS 2
 ###  ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > No settings yet
