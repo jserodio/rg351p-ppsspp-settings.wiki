@@ -56,6 +56,10 @@ Drop your **ini** files here for **351ELEC**
 ### ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Plays on defaults
 
+## CODED ARMS
+### 20/30/60 FPS (smooth with cheats)[#008000](https://via.placeholder.com/15/008000/000000?text=+)Good(upon cheat activation)
+> Frame skip + frame buffer (1) + 30 fps cheat
+
 ## CRUSH
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > [ULES00765_ppsspp.ini](../blob/main/inis/351ELEC/ULES00765_ppsspp.ini)  
