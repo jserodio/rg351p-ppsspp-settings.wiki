@@ -408,7 +408,6 @@ These are unplayable as of today
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
 - GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
-- GRAND THEFT AUTO: CHINATOWN WARS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Hammerin' hero (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Killzone (20%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
