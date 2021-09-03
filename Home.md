@@ -322,8 +322,9 @@ Drop your **ini** files here for **351ELEC**
 
 ## TACTICS OGRE: LET US CLING TOGETHER
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
-> Buffered rendering=1 + Simulate block transfer effects=0 + Frame Skipping 2 + Auto frameskip=1 + Force Max FPS 60 + All speed hacks<br>
-This will secure an almost glitchless gameplay. Some cutscenes will drop to 15-30fps, this does not happen with the stock firmware.<br>
+> Buffered rendering=1 + Simulate block transfer=0 + Frame Skipping 2 + Auto frameskip=1 + Force Max FPS 60 + All speed hacks.<br>
+This will secure an almost glitchless gameplay.<br>
+Some cutscenes will drop to 15-30fps, this doesn't happen with the stock firmware.<br>
 The intro will get choppy, just skip it by pressing start, same with the character creation, beyond that it's ok.
 
 ## TEKKEN DARK RESURRECTION
