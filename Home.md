@@ -151,9 +151,10 @@ Drop your **ini** files here for **351ELEC**
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## God Of War: Ghost Of Sparta 
-### 20/20 FPS (almost always 100% smooth gameplay) ### (may make the UI look weird, Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
+### 20/20 FPS (almost always 100% smooth gameplay) ### (Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Force max fps: **20** + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture **(on)** + Disable slower effects **(on)** + Change emulated PSP's CPU clock: **auto**
-**WARNING: THIS MAY OR MAY NOT WORK FOR YOU**
+>**WARNING: THIS MAY OR MAY NOT WORK FOR YOU**
+>PROBLEMS: may make the UI look weird, cutscenes will have some glitches
 
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
@@ -285,7 +286,7 @@ Drop your **ini** files here for **351ELEC**
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Had a save file in front of the first two bosses and there was a visible stutter as well as  
 > input lag due to buffer frame set to 2  
-> use frame skip for the stutter and no-buffer frames for better input and just in case  
+> use frameskip for the stutter and no-buffer frames for better input and just in case  
 > you face stutter set buffer frame to 1 but remember there will be lag input  
 
 ## RIDGE RACER
