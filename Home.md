@@ -150,9 +150,10 @@ Drop your **ini** files here for **351ELEC**
 ### 20/20 FPS (100% smooth gameplay(?), the 20fps cap seems to be like this for the game) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
-## God Of War: Ghost Of Sparta
-### 20/20 FPS (almost always 100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
-> Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture + Disable slower effects + Change emulated PSP's CPU clock set to auto
+## God Of War: Ghost Of Sparta 
+### 20/20 FPS (almost always 100% smooth gameplay) (Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
+> Force max fps: 20 + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture (on) + Disable slower effects (on) + Change emulated PSP's CPU clock: auto 
+**WARNING: THIS MAY OR MAY NOT WORK FOR YOU**
 
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
