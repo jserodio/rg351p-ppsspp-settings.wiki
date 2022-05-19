@@ -137,8 +137,8 @@ Drop your **ini** files here for **351ELEC**
 
 ## FINAL FANTASY 3
 ### 30/30 (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
-> For no stuttering intro (skip buffer effects, force max fps 30, frameskip off, no buffer and cpu clock to 333, save and restart)
-> USA version has much less input lag than european version (not sure why!)
+> For no stuttering intro (skip buffer effects, force max fps 30, frameskip off, no buffer and CPU clock to 333, save and restart)
+> USA version has much less input lag than European version (not sure why!)
 > No ini yet sorry
 
 ## FINAL FANTASY VII - CRISIS CORE
@@ -151,8 +151,8 @@ Drop your **ini** files here for **351ELEC**
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
 ## God Of War: Ghost Of Sparta 
-### 20/20 FPS (almost always 100% smooth gameplay) (Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
-> Force max fps: 20 + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture (on) + Disable slower effects (on) + Change emulated PSP's CPU clock: auto 
+### 20/20 FPS (almost always 100% smooth gameplay) ### (may make the UI look weird, Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
+> Force max fps: **20** + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture **(on)** + Disable slower effects **(on)** + Change emulated PSP's CPU clock: **auto**
 **WARNING: THIS MAY OR MAY NOT WORK FOR YOU**
 
 ## GODS EATER BURST
