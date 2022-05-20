@@ -153,6 +153,7 @@ Drop your **ini** files here for **351ELEC**
 ## God Of War: Ghost Of Sparta 
 ### 20/20 FPS (almost always 100% smooth gameplay) ### (Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Force max fps: **20** + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture **(on)** + Disable slower effects **(on)** + Change emulated PSP's CPU clock: **auto**
+> [Showcase video](../blob/main/settings/BOMBERMAN.md)
 >**WARNING: THIS MAY OR MAY NOT WORK FOR YOU**
 >PROBLEMS: may make the UI look weird, cutscenes will have some glitches
 
@@ -413,7 +414,6 @@ These are unplayable as of today
 - Digimon Adventure 8-11/30 fps ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
 - GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
-- GOD OF WAR®: GHOST OF SPARTA ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Hammerin' hero (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Killzone (20%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
