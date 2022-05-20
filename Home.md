@@ -156,6 +156,9 @@ Drop your **ini** files here for **351ELEC**
 #### **WARNING**: THIS MAY OR MAY NOT WORK FOR YOU
 #### **PROBLEMS**: may make the UI look weird, cutscenes will have some glitches
 
+## God Of War: CHAINS OF OLYMPUS
+
+
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Works on defaults, make sure **I/O Timing Method** is set **Simulate UMD Delays**
@@ -412,7 +415,6 @@ These are unplayable as of today
 - Burnout Legends (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Digimon Adventure 8-11/30 fps ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
-- GOD OF WAR: CHAINS OF OLYMPUS ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Hammerin' hero (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Killzone (20%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
