@@ -156,8 +156,8 @@ Drop your **ini** files here for **351ELEC**
 #### **WARNING**: THIS MAY OR MAY NOT WORK FOR YOU
 #### **PROBLEMS**: may make the UI look weird, cutscenes will have some glitches
 
-## God Of War: CHAINS OF OLYMPUS
-
+## God Of War: Chains Of Olympus
+### [same setting with God Of Wars: Ghost Of Sparta](https://github.com/jserodio/rg351p-ppsspp-settings/wiki#god-of-war-ghost-of-sparta)
 
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
