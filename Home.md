@@ -150,14 +150,7 @@ Drop your **ini** files here for **351ELEC**
 ### 20/20 FPS (100% smooth gameplay(?), the 20fps cap seems to be like this for the game) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
-## God Of War: Ghost Of Sparta 
-### 20/20 FPS (unstable speed but 100% - 60%, fps can drop same with speed) ### (Kaneki Cat#2091 was here) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
-> Force max fps: **20** + Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping + Lazy texture **(on)** + Disable slower effects **(on)** + Change emulated PSP's CPU clock: **auto**
-#### **WARNING**: THIS MAY OR MAY NOT WORK FOR YOU
-#### **PROBLEMS**: may make the UI look weird, cutscenes will have some glitches
 
-## God Of War: Chains Of Olympus
-> [same settings and problems with God Of Wars: Ghost Of Sparta](https://github.com/jserodio/rg351p-ppsspp-settings/wiki#god-of-war-ghost-of-sparta)
 
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
@@ -411,10 +404,15 @@ The intro will get choppy, just skip it by pressing start, same with the charact
 
 ## Games we tried and you should avoid (from A to Z)
 These are unplayable as of today
+
 - Burnout Dominator (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Burnout Legends (50%-70%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Digimon Adventure 8-11/30 fps ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Final Fantasy II [**Issue open**: lags only on minimap sadly](https://github.com/jserodio/rg351p-ppsspp-settings/issues/2)
+- God Of War: Ghost Of Sparta: 20/20 FPS (100% - 60%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+>Force max fps: **20** + Skip buffer effects (non-buffered, faster) (or buffer effects with fameskiping: 1) + Simulate block transfer effects + No frameskipping + Lazy texture **(on)** + Disable slower effects **(on)** + Change emulated PSP's CPU clock: **auto**
+- God Of War: Chains Of Olympus
+> [same settings and problems with God Of Wars: Ghost Of Sparta](https://github.com/jserodio/rg351p-ppsspp-settings/wiki#god-of-war-ghost-of-sparta)
 - Hammerin' hero (50%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Killzone (20%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
 - Lego Star Wars II The original trilogy (60-90%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
