@@ -322,6 +322,10 @@ Drop your **ini** files here for **351ELEC**
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
+
+## Syphon Filter: Dark Mirror
+>Buffered Effects + Frameskip 2 + Simulate Block transfer + Frameskip type (number of frames) Auto Frameskip + Force Max FPS 20 (May show 20FPS but 30FPS full speed in reality) 
+
 ## TACTICS OGRE: LET US CLING TOGETHER
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Buffered rendering=1 + Simulate block transfer=0 + Frame Skipping 2 + Auto frameskip=1 + Force Max FPS 60<br>
