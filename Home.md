@@ -150,8 +150,6 @@ Drop your **ini** files here for **351ELEC**
 ### 20/20 FPS (100% smooth gameplay(?), the 20fps cap seems to be like this for the game) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Skip buffer effects (non-buffered, faster) + Simulate block transfer effects + No frameskipping
 
-
-
 ## GODS EATER BURST
 ### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
 > Works on defaults, make sure **I/O Timing Method** is set **Simulate UMD Delays**
@@ -206,6 +204,10 @@ Drop your **ini** files here for **351ELEC**
 > [UCES00304_ppsspp.ini](../blob/main/inis/351ELEC/UCES00304_ppsspp.ini)  
 > [Settings](../blob/main/settings/LOCOROCO.md)  
 > Default works too
+
+## LUMINES: PUZZLE FUSION
+### 30/30 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
+> Default Settings
 
 ## LUNAR: SILVER STAR HARMONY
 ### 60/60 FPS (100% smooth gameplay) ![#008000](https://via.placeholder.com/15/008000/000000?text=+) Good
