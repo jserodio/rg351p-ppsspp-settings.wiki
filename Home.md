@@ -441,3 +441,5 @@ These are unplayable as of today
 - Tony Hawk's Underground 2 Remix ![#FFA500](https://via.placeholder.com/15/FFA500/000000?text=+) Playable Default Settings
 - UNO (minis) Doesn't draw any cards to start playing ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable  
 - Zenonia ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable. Input lags, the text and animation runs really choppy.
+- Wipeout Pluse (60%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
+- Wipeout Pure (60%) ![#FF0000](https://via.placeholder.com/15/FF0000/000000?text=+) Unplayable
